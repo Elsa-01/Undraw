@@ -29,14 +29,49 @@ gap:25px;
 
 .hero {
 width: 90%;
+padding-top: 90px;
 }
 
+.hero h1{
+font-size: 38px;
+line-height: 0.9;
+color: black;
+text-align: center;
+}
+
+.hero h1 span{
+color:#536ef6;
+text-decoration: underline;
+}
+
+.hero button{
+margin-top: 40px;
+color: white;
+background-color: #665df5;
+font-size:15px;
+text-align: center;
+border-radius: 5px;
+padding: 15px;
+width: 300px;
+border: none;
+font-weight: bold;
+}
+
+.hero p{
+    margin-top: 30px;
+    color:black;
+    font-size: 14px;
+    text-align: center;
+
+
+}
 .top-illustrations{
 display: flex;
 /* background-color: blue; */
 justify-content:space-around;
 align-items: flex-end;
 padding: 0 50px;
+padding-top: 90px;
 }
 
 img{
@@ -94,7 +129,7 @@ line-height: 1.5;
 margin-bottom: 25px;
 }
 
-@mwdia (max-width: 768px) {
+@media (max-width: 768px) {
     .cards {
         flex-direction:column;
         align-items: center;
@@ -105,6 +140,42 @@ margin-bottom: 25px;
         width:90vw;
         margin-bottom: 40px;
     }
+
+.paragraph{
+justify-content: center;
+text-align: center;
+font-size: 30px;
+}
+
+.features{
+display: grid;
+grid-template-columns: repeat (3, 1fr);
+width: 100px;
+max-width: 1200px;
+gap: 20px;
+
+}
+
+.boxes{
+    padding:30px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: black;
+    border-radius: 8px;
+    border: 1px solid black;
+}
+
+@media (max-width: 768px) {
+    .features{
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
+
 
 
 
